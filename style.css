@@ -1,0 +1,146 @@
+:root {
+    --bg-negro: #19171b;      /* Negro Noguchi */
+    --rojo-sangre: #75020f;   /* Rojo vibrante */
+    --rojo-oscuro: #51080d;   /* Rojo medio */
+    --vino-profundo: #2b0307; /* Rojo sombra */
+    --texto: #d1d1d1;
+    --blanco-puro: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-negro);
+    color: var(--texto);
+    font-family: 'Cormorant Garamond', serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, .logo {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+}
+
+/* Navegación */
+header {
+    background: rgba(25, 23, 27, 0.95);
+    padding: 1rem 5%;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid var(--vino-profundo);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: var(--texto);
+    text-decoration: none;
+    margin-left: 2rem;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--rojo-sangre);
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&q=80'); /* Imagen de fondo sugerida */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: var(--rojo-sangre);
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+/* Galería */
+#galeria {
+    padding: 5rem 5%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--texto);
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(40%);
+    transition: 0.5s;
+    border: 1px solid var(--rojo-oscuro);
+}
+
+.item img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.03);
+    border-color: var(--rojo-sangre);
+}
+
+/* Formulario */
+#contacto {
+    background-color: var(--vino-profundo);
+    padding: 5rem 5%;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: var(--bg-negro);
+    border: 1px solid var(--rojo-oscuro);
+    color: white;
+}
+
+.btn-submit {
+    background-color: var(--rojo-sangre);
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-family: 'Cinzel', serif;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: var(--rojo-oscuro);
+}
